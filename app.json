@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Miller AI Delivery",
+    "slug": "miller-ai-customer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#3ab96a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "co.uk.milleraidelivery.customer",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We need your location to find nearby restaurants and track your order."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#3ab96a"
+      },
+      "package": "co.uk.milleraidelivery.customer",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Miller AI to use your location."
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
